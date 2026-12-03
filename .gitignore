@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+*.h5
+*.docx
+*.pdf
+*.bak
+WhatsApp Image*
