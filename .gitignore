@@ -2,8 +2,11 @@
 __pycache__/
 .venv/
 .env
+data/
 *.h5
 *.docx
+*.csv
+*.xlsx
 *.pdf
 *.bak
 WhatsApp Image*
